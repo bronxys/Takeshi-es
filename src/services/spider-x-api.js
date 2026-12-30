@@ -110,23 +110,6 @@ export async function gemini(text) {
   return data.response;
 }
 
-export async function gpt5Mini(text) {
-  if (!text) {
-    throw new Error("Você precisa informar o parâmetro de texto!");
-  }
-
-  const spiderApiToken = requireSpiderApiToken();
-
-  const { data } = await axios.post(
-    `${SPIDER_API_BASE_URL}/ai/gpt-5-mini?api_key=${spiderApiToken}`,
-    {
-      text,
-    },
-  );
-
-  return data.response;
-}
-
 export async function deepseekV4Flash(text) {
   if (!text) {
     throw new Error("Você precisa informar o parâmetro de texto!");
@@ -338,7 +321,7 @@ export async function imageAI(description) {
   const spiderApiToken = requireSpiderApiToken();
 
   const { data } = await axios.get(
-    `${SPIDER_API_BASE_URL}/ai/flux?text=${encodeURIComponent(
+    `${SPIDER_API_BASE_URL}/ai/recraft-v4-1-flash?text=${encodeURIComponent(
       description,
     )}&api_key=${spiderApiToken}`,
   );

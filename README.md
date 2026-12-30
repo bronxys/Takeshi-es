@@ -506,9 +506,7 @@ La columna **API necesaria** indica si el comando requiere configurar Spider X o
 | Buscar vídeos en YouTube | `/yt-search` | Spider X |
 | Generar voz desde texto | `/tts` | Spider X |
 | Crear un sticker con inteligencia artificial | `/ia-sticker` | Spider X |
-| Consultar GPT-5 Mini | `/gpt-5-mini` | Spider X |
 | Consultar Google Gemini | `/gemini` | Spider X |
-| Generar una imagen con Flux | `/flux` | Spider X |
 | Consultar DeepSeek V4 Flash | `/deepseek` | Spider X |
 | Descargar vídeo de YouTube | `/yt-mp4` | Spider X |
 | Descargar audio de YouTube | `/yt-mp3` | Spider X |

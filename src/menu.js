@@ -136,9 +136,7 @@ export function menuMessage(groupJid) {
 
 ╭━━⪩ IA ⪨━━
 ▢
-▢ • ${prefix}flux
 ▢ • ${prefix}gemini
-▢ • ${prefix}gpt-5-mini
 ▢ • ${prefix}deepseek
 ▢ • ${prefix}ia-sticker
 ▢ • ${prefix}tts

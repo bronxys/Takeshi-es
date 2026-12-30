@@ -184,7 +184,7 @@ actually proves payment content.
 `src/services/spider-x-api.js` powers:
 
 - downloads from TikTok, YouTube, Instagram, Facebook, Pinterest
-- AI endpoints such as Gemini, GPT-5 Mini, Flux
+- AI endpoints such as Gemini, DeepSeek, Recraft
 - sticker endpoints such as `attp`, `ttp`, and `brat`
 - utility endpoints used by several commands
 
